@@ -21,3 +21,7 @@ I am thinking about making it an ordinary grid based inventory.
 Building System -- 0%
 
 It's also a no-brainer to have. I think I am the most excited about learning how to make it work, and I have some ideas.
+
+Enemy AI - 10%
+
+Yea.. one of the hardest parts?
